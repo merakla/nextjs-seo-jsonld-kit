@@ -1,0 +1,27 @@
+{
+  "name": "@merakla/nextjs-seo-jsonld-kit",
+  "version": "1.0.0",
+  "description": "Zero-dependency, XSS-safe Schema.org JSON-LD builders for Next.js 16 App Router and React 19.",
+  "license": "MIT",
+  "author": "Merakla Studio <support@merakla.com> (https://merakla.com)",
+  "homepage": "https://merakla.com/products/nextjs-seo-jsonld-kit",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/merakla/nextjs-seo-jsonld-kit.git"
+  },
+  "keywords": [
+    "nextjs",
+    "seo",
+    "json-ld",
+    "schema-org",
+    "structured-data",
+    "merakla"
+  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "README.md", "AGENT_GUIDE.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc --noEmit"
+  }
+}
